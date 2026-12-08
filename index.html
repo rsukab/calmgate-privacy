@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CalmGate</title>
+  <style>
+    :root {
+      --bg: #0b0d0e;
+      --surface: #131b2e;
+      --card: #162036;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #5eead4;
+      --border: rgba(148, 163, 184, 0.18);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f7f6f2;
+        --surface: #eceae3;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0d9488;
+        --border: rgba(15, 23, 42, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(94, 234, 212, 0.12);
+      border: 1px solid rgba(94, 234, 212, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 32px;
+      margin: 0 0 8px;
+      line-height: 1.2;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 0 0 10px;
+      color: var(--accent);
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--text);
+      margin: 0 0 10px;
+    }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; margin: 0 0 10px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="badge">100% On-Device Privacy</div>
+    <h1>Privacy Policy for CalmGate</h1>
+    <p class="updated">Effective Date: December 3, 2026 • Package: <code>com.calmgate.app</code></p>
+
+    <section class="card">
+      <h2>1. Summary — Zero Data Collection</h2>
+      <p>
+        <strong>CalmGate</strong> is an offline-first digital wellbeing application for Android.
+        We do <strong>not</strong> collect, store on external servers, sell, share, or transmit any personal data,
+        screen content, notification text, app usage history, or device identifiers.
+      </p>
+      <p>
+        There are no user accounts, no cloud servers, no analytics SDKs, and no third-party advertising trackers in CalmGate.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Android AccessibilityService API Disclosure</h2>
+      <p>
+        CalmGate requests permission to use Android's <code>AccessibilityService</code> strictly locally on your device for two core user-enabled features:
+      </p>
+      <ul>
+        <li><strong>YouTube Shorts Blocker:</strong> Detects when you enter YouTube Shorts and automatically navigates back so you can keep regular YouTube videos without doomscrolling.</li>
+        <li><strong>Mindful Launch Delay &amp; Session Check-in:</strong> Detects when you launch or stay in apps you explicitly selected (such as Facebook, Instagram, or TikTok) and displays a brief breathing pause countdown.</li>
+      </ul>
+      <p>
+        <strong>Strict Privacy Guarantee:</strong> CalmGate never reads passwords, messages, form inputs, or personal browsing history, and never logs or transmits any accessibility event data off your device. You may disable this permission at any time in Android Settings.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. Android Notification Access Disclosure</h2>
+      <p>
+        When you enable <strong>Notification Batching</strong>, CalmGate uses Android's <code>NotificationListenerService</code> solely on your device to temporarily hold notifications from apps you explicitly choose and display them in your local Batched Inbox at your scheduled digest times.
+      </p>
+      <ul>
+        <li>Calls, alarms, ongoing media/navigation, and security/OTP verification messages bypass batching automatically.</li>
+        <li>Held notifications are stored exclusively in private app storage on your device and are automatically pruned after 7 days (or immediately when you tap <em>Clear All</em>).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Installed Apps List</h2>
+      <p>
+        CalmGate queries your device's launchable apps locally using Android's standard <code>&lt;queries&gt;</code> declaration solely so you can pick which apps to delay or batch. This list never leaves your device.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. In-App Purchases (Google Play Billing)</h2>
+      <p>
+        Optional CalmGate Pro upgrades (Annual Subscription or Lifetime One-Time Purchase) are processed exclusively by <strong>Google Play Billing</strong>. CalmGate does not receive, process, or store your credit card or payment information. Purchase status is synced locally to unlock Pro features offline.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>
+        Because all preferences, focus counts, and batched notifications live solely on your Android device, clearing CalmGate's app storage or uninstalling CalmGate permanently deletes 100% of your data immediately.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Children's Privacy</h2>
+      <p>
+        CalmGate does not knowingly collect any personal information from anyone, including children under 13.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy or CalmGate's on-device privacy architecture, please contact us at:
+        <a href="mailto:calmgate.support@gmail.com">calmgate.support@gmail.com</a>
+      </p>
+    </section>
+
+    <p class="footer">© 2026 CalmGate. Built with 100% on-device privacy.</p>
+  </main>
+</body>
+</html>
