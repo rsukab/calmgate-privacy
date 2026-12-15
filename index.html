@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — CalmGate</title>
+  <title>CalmGate — User Guide &amp; Support</title>
   <style>
     :root {
       --bg: #0b0d0e;
@@ -12,6 +12,9 @@
       --text: #f1f5f9;
       --muted: #94a3b8;
       --accent: #5eead4;
+      --warn-bg: rgba(251, 191, 36, 0.10);
+      --warn-border: rgba(251, 191, 36, 0.45);
+      --warn-text: #fde68a;
       --border: rgba(148, 163, 184, 0.18);
     }
     @media (prefers-color-scheme: light) {
@@ -22,6 +25,9 @@
         --text: #0f172a;
         --muted: #475569;
         --accent: #0d9488;
+        --warn-bg: #fffbeb;
+        --warn-border: #f59e0b;
+        --warn-text: #92400e;
         --border: rgba(15, 23, 42, 0.12);
       }
     }
@@ -32,144 +38,223 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.68;
-      padding: 32px 16px 64px;
+      padding: 28px 16px 64px;
     }
-    .container {
-      max-width: 760px;
-      margin: 0 auto;
+    .container { max-width: 820px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
     }
     .badge {
       display: inline-block;
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
+      letter-spacing: 0.04em;
       color: var(--accent);
       background: rgba(94, 234, 212, 0.12);
       border: 1px solid rgba(94, 234, 212, 0.35);
-      padding: 4px 12px;
+      padding: 5px 12px;
       border-radius: 999px;
-      margin-bottom: 14px;
     }
-    h1 {
-      font-size: 32px;
-      margin: 0 0 8px;
-      line-height: 1.2;
+    .nav-link {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
     }
-    .updated {
-      color: var(--muted);
-      font-size: 14px;
-      margin-bottom: 28px;
-    }
+    .nav-link:hover { text-decoration: underline; }
+    h1 { font-size: 30px; margin: 0 0 8px; line-height: 1.25; }
+    .lead { color: var(--muted); margin: 0 0 24px; font-size: 15px; }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 22px 24px;
+      padding: 20px 22px;
       margin-bottom: 16px;
     }
-    h2 {
-      font-size: 18px;
-      margin: 0 0 10px;
-      color: var(--accent);
+    h2 { font-size: 18px; margin: 0 0 10px; color: var(--accent); }
+    h3 { font-size: 15px; margin: 14px 0 6px; color: var(--text); }
+    p, li { font-size: 14.5px; margin: 0 0 8px; }
+    ul, ol { padding-left: 20px; margin: 0 0 10px; }
+    .tip {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      margin-top: 10px;
     }
-    p, li {
-      font-size: 15px;
-      color: var(--text);
-      margin: 0 0 10px;
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 14px;
     }
-    p:last-child, ul:last-child { margin-bottom: 0; }
-    ul { padding-left: 20px; margin: 0 0 10px; }
+    th, td {
+      border-bottom: 1px solid var(--border);
+      padding: 10px 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { color: var(--accent); font-weight: 700; }
+    code {
+      background: var(--surface);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .footer {
-      margin-top: 28px;
-      font-size: 13px;
-      color: var(--muted);
       text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
     }
   </style>
 </head>
 <body>
   <main class="container">
-    <div class="badge">100% On-Device Privacy</div>
-    <h1>Privacy Policy for CalmGate</h1>
-    <p class="updated">Effective Date: December 3, 2026 • Package: <code>com.calmgate.app</code></p>
+    <div class="topbar">
+      <span class="badge">CalmGate • 100% On-Device Privacy</span>
+      <a class="nav-link" href="./privacy-policy.html">Privacy Policy</a>
+    </div>
+
+    <h1>CalmGate — Android User Guide &amp; Support</h1>
+    <p class="lead">
+      A lightweight, 100% offline digital wellbeing app for Android — no servers, no account login, no ads, and no launcher replacement.
+    </p>
 
     <section class="card">
-      <h2>1. Summary — Zero Data Collection</h2>
-      <p>
-        <strong>CalmGate</strong> is an offline-first digital wellbeing application for Android.
-        We do <strong>not</strong> collect, store on external servers, sell, share, or transmit any personal data,
-        screen content, notification text, app usage history, or device identifiers.
-      </p>
-      <p>
-        There are no user accounts, no cloud servers, no analytics SDKs, and no third-party advertising trackers in CalmGate.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>2. Android AccessibilityService API Disclosure</h2>
-      <p>
-        CalmGate requests permission to use Android's <code>AccessibilityService</code> strictly locally on your device for two core user-enabled features:
-      </p>
+      <h2>1. The 3 Core Focus Shields</h2>
       <ul>
-        <li><strong>YouTube Shorts Blocker:</strong> Detects when you enter YouTube Shorts and automatically navigates back so you can keep regular YouTube videos without doomscrolling.</li>
-        <li><strong>Mindful Launch Delay &amp; Session Check-in:</strong> Detects when you launch or stay in apps you explicitly selected (such as Facebook, Instagram, or TikTok) and displays a brief breathing pause countdown.</li>
-      </ul>
-      <p>
-        <strong>Strict Privacy Guarantee:</strong> CalmGate never reads passwords, messages, form inputs, or personal browsing history, and never logs or transmits any accessibility event data off your device. You may disable this permission at any time in Android Settings.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>3. Android Notification Access Disclosure</h2>
-      <p>
-        When you enable <strong>Notification Batching</strong>, CalmGate uses Android's <code>NotificationListenerService</code> solely on your device to temporarily hold notifications from apps you explicitly choose and display them in your local Batched Inbox at your scheduled digest times.
-      </p>
-      <ul>
-        <li>Calls, alarms, ongoing media/navigation, and security/OTP verification messages bypass batching automatically.</li>
-        <li>Held notifications are stored exclusively in private app storage on your device and are automatically pruned after 7 days (or immediately when you tap <em>Clear All</em>).</li>
+        <li><strong>YouTube Shorts Blocker (Free):</strong> Automatically exits YouTube Shorts locally on your device while keeping regular YouTube videos and tutorials playable.</li>
+        <li><strong>Mindful Launch Delay &amp; Recurring Check-in:</strong> Shows a calm breathing countdown (<code>5s</code>–<code>30s</code>) before opening Facebook, Instagram, TikTok, or any selected app—plus optional <code>5m</code> / <code>10m</code> / <code>15m</code> session check-ins to stop autopilot scrolling.</li>
+        <li><strong>Notification Batching (Scheduled Digest):</strong> Silently holds noisy notifications in your local Batched Inbox and delivers a tidy summary on your chosen preset or custom schedule—while calls, alarms, ongoing media/navigation, and OTP verification codes pass through immediately.</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>4. Installed Apps List</h2>
+      <h2>2. Quick Setup (Permissions)</h2>
+      <h3>A. Focus Shield (Accessibility Service)</h3>
+      <ol>
+        <li>Tap <strong>Review &amp; Enable Shield</strong> in onboarding or on the <strong>Home</strong> tab, read the privacy disclosure, and tap <strong>Accept &amp; Enable</strong>.</li>
+        <li>Inside Android <strong>Accessibility Settings</strong>:
+          <ul>
+            <li><strong>Xiaomi / Redmi / POCO (HyperOS / MIUI):</strong> Tap <strong>Downloaded apps → CalmGate Focus Shield</strong> → toggle ON.</li>
+            <li><strong>Samsung (One UI):</strong> Tap <strong>Installed apps → CalmGate Focus Shield</strong> → toggle ON → <strong>Allow</strong>.</li>
+            <li><strong>Pixel / Stock Android:</strong> Find <strong>CalmGate Focus Shield</strong> → toggle ON → <strong>Allow</strong>.</li>
+          </ul>
+        </li>
+      </ol>
+      <h3>B. Notification Access &amp; Digest Alerts (Optional)</h3>
+      <ol>
+        <li>Tap <strong>Enable Notification Access</strong> on the <strong>Home</strong> or <strong>Inbox</strong> tab and toggle <strong>CalmGate</strong> ON.</li>
+        <li>On Android 13+, tap <strong>Allow Notifications</strong> when prompted so scheduled digest alerts can appear in your status bar.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>3. Device-Specific Background Setup (All Android Brands)</h2>
       <p>
-        CalmGate queries your device's launchable apps locally using Android's standard <code>&lt;queries&gt;</code> declaration solely so you can pick which apps to delay or batch. This list never leaves your device.
+        Many Android phone makers aggressively pause background services or block background pop-ups by default. Complete this one-time setup (accessible anytime inside CalmGate via <strong>Home → Device Setup</strong>):
+      </p>
+      <table>
+        <thead>
+          <tr><th>Phone Brand</th><th>Recommended Settings (in CalmGate App Info)</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Xiaomi / Redmi / POCO</strong><br />(HyperOS / MIUI)</td>
+            <td><strong>Other permissions</strong> → enable <strong>Open new windows while running in the background</strong> (Always allow) + <strong>Battery saver → No restrictions</strong> + <strong>Autostart</strong>. <em>(Home screen shortcuts &amp; Lock screen display are not needed.)</em></td>
+          </tr>
+          <tr>
+            <td><strong>Vivo / iQOO</strong><br />(FuntouchOS / OriginOS)</td>
+            <td><strong>Permissions</strong> → enable <strong>Background pop-ups</strong> (Display pop-up window while in background) + <strong>Battery → Unrestricted</strong>.</td>
+          </tr>
+          <tr>
+            <td><strong>Samsung</strong> (One UI)</td>
+            <td><strong>Battery</strong> → select <strong>Unrestricted</strong> so Samsung Sleeping Apps never pauses Focus Shield or delays Digests.</td>
+          </tr>
+          <tr>
+            <td><strong>Oppo / Realme / OnePlus</strong><br />(ColorOS / OxygenOS)</td>
+            <td><strong>Battery usage</strong> → enable <strong>Allow background activity</strong> and <strong>Allow auto-launch</strong>.</td>
+          </tr>
+          <tr>
+            <td><strong>Huawei / Honor</strong><br />(EMUI / MagicOS)</td>
+            <td><strong>Battery → App launch</strong> → switch to <strong>Manage manually</strong> (enable Auto-launch &amp; Run in background).</td>
+          </tr>
+          <tr>
+            <td><strong>Google Pixel / Motorola / Stock</strong></td>
+            <td><strong>App battery usage</strong> → select <strong>Unrestricted</strong> so Android Doze mode minimizes digest drift.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>4. Using the 4 Tabs</h2>
+      <ul>
+        <li><strong>Home:</strong> View daily stats (Shorts Blocked, Pauses Won, Notifs Held), your <strong>7-Day Focus Trend &amp; Streak</strong>, shield status, Theme switcher (System / Dark / Light), Privacy Policy, Device Setup, and Good to Know.</li>
+        <li><strong>Shorts:</strong> Toggle <strong>YouTube Shorts Blocker</strong> on/off, or jump straight to Delay &amp; Check-in for Facebook, Instagram, and TikTok.</li>
+        <li><strong>Delay:</strong> Pick pause duration (<code>5s / 10s</code> Free, <code>15s / 30s</code> Pro), set <strong>Recurring Session Check-in</strong> (<code>Off / 5m</code> Free, <code>10m / 15m</code> Pro), and select apps via <strong>Quick Pick</strong> or <strong>Search</strong> (active apps stay pinned at the top).</li>
+        <li><strong>Inbox:</strong> Toggle batching, pick preset digest times or tap <strong>+ Custom</strong> for your own schedule, keep <strong>Bypass Calls, Alarms &amp; OTP</strong> ON, search &amp; pick apps, expand held messages (<strong>Show all</strong>), clear individual apps (<strong>Clear</strong>), or test with <strong>Digest Now</strong>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Free vs. CalmGate Pro</h2>
+      <table>
+        <thead>
+          <tr><th>Feature</th><th>Free</th><th>CalmGate Pro</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>YouTube Shorts Blocker</td><td>Included (Free)</td><td>Included</td></tr>
+          <tr><td>Mindful Launch Delay &amp; Check-in</td><td>1 app (<code>5s/10s</code> + <code>5m</code>)</td><td>Unlimited apps + <code>15s/30s</code> + <code>10m/15m</code></td></tr>
+          <tr><td>Notification Batching</td><td>3 apps + 1 digest time</td><td>Unlimited apps + multiple &amp; custom times</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:12px;">
+        <strong>Fair Pricing (Google Play Billing):</strong> Annual Plan <code>$9.99 / year</code> (7-day free trial, auto-renews unless canceled in Google Play) or Lifetime Access <code>$14.99</code> (one-time purchase, keep forever). Switching phones? Tap <strong>Upgrade Pro → Restore Purchase</strong>.
       </p>
     </section>
 
     <section class="card">
-      <h2>5. In-App Purchases (Google Play Billing)</h2>
+      <h2>6. Natural Limitations &amp; Good to Know</h2>
       <p>
-        Optional CalmGate Pro upgrades (Annual Subscription or Lifetime One-Time Purchase) are processed exclusively by <strong>Google Play Billing</strong>. CalmGate does not receive, process, or store your credit card or payment information. Purchase status is synced locally to unlock Pro features offline.
+        To stay lightweight, battery-friendly, 100% offline, and Google Play-safe, please keep these natural Android limits in mind (also readable inside the app under <strong>Home → Good to Know</strong>):
       </p>
+      <ul>
+        <li><strong>OEM Background Limits:</strong> Xiaomi, Vivo, Samsung, Oppo, and Huawei restrict background services and pop-ups until you complete the one-time setup in Section 3.</li>
+        <li><strong>Digest Timing in Deep Doze Mode:</strong> CalmGate uses battery-friendly <code>WorkManager</code> instead of battery-draining exact alarms. When your phone sits locked and idle in Deep Doze mode, scheduled digests may arrive <strong>15–45 minutes</strong> after your chosen time. Setting Battery to <code>Unrestricted</code> minimizes drift.</li>
+        <li><strong>YouTube App Updates:</strong> YouTube Shorts detection relies on YouTube's Shorts player layout IDs. If a major YouTube update changes those IDs, blocking may pause briefly until a quick CalmGate update ships.</li>
+        <li><strong>Facebook, Instagram &amp; TikTok Protection:</strong> Rather than fragile in-feed UI scraping that breaks frequently, CalmGate protects these apps reliably across updates via <strong>Mindful Launch Delay &amp; Recurring Session Check-ins</strong>.</li>
+        <li><strong>100% On-Device Storage (No Cloud Sync):</strong> CalmGate has zero servers and disables cloud backup (<code>allowBackup="false"</code>). Uninstalling or clearing app storage permanently erases your local 7-day history, settings, and held notifications—while Pro purchases can always be restored via Google Play.</li>
+        <li><strong>Banking &amp; OTP Safety:</strong> Always install CalmGate from the official <strong>Google Play Store</strong> so banking apps trust it. Although CalmGate detects OTP/2FA codes locally across major languages, we recommend keeping banking and authenticator apps out of Notification Batching.</li>
+      </ul>
     </section>
 
     <section class="card">
-      <h2>6. Data Retention &amp; Deletion</h2>
+      <h2>7. Need Help? Contact Support</h2>
       <p>
-        Because all preferences, focus counts, and batched notifications live solely on your Android device, clearing CalmGate's app storage or uninstalling CalmGate permanently deletes 100% of your data immediately.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>7. Children's Privacy</h2>
-      <p>
-        CalmGate does not knowingly collect any personal information from anyone, including children under 13.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>8. Contact Us</h2>
-      <p>
-        If you have questions about this Privacy Policy or CalmGate's on-device privacy architecture, please contact us at:
+        Have feedback, found a YouTube layout change, or need help with your device setup? Email us anytime at:
         <a href="mailto:calmgate.support@gmail.com">calmgate.support@gmail.com</a>
       </p>
+      <p>
+        Read our full privacy commitment: <a href="./privacy-policy.html">CalmGate Privacy Policy</a>
+      </p>
     </section>
 
-    <p class="footer">© 2026 CalmGate. Built with 100% on-device privacy.</p>
+    <p class="footer">© 2026 CalmGate • Built with 100% On-Device Privacy</p>
   </main>
 </body>
 </html>
